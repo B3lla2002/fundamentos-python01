@@ -10,4 +10,5 @@
 - Estructuras de datos
     - Strings
     - Listas
-    - duplas
+    - tuplas
+    - diccionarios
