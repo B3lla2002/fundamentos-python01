@@ -1,0 +1,13 @@
+- Variables 
+- Operadores de comparación
+- Operadores matemáticos
+- Estructuras de control
+    - Condicionales
+    - Bucles    
+        - Ciclos finitos (ciclo for)
+        - Ciclos infinitos (ciclo while)
+    - Funciones
+- Estructuras de datos
+    - Strings
+    - Listas
+    - duplas
